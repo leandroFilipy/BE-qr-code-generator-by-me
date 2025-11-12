@@ -45,4 +45,4 @@ Sinta-se livre para usar, modificar e contribuir!
 
 ---
 
-Feito com 💙 por [leandroFilipy](https://github.com/leandroFilipy)
+Feito com Aura +999 por [leandroFilipy](https://github.com/leandroFilipy)
